@@ -1,0 +1,5 @@
+riscv-gnu-toolchain/
+opensbi/
+u-boot-xlnx/
+linux-xlnx/
+busybox/

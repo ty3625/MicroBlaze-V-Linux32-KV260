@@ -1,0 +1,5 @@
+# Ignore Xilinx project files and logs
+.Xil/
+*.jou
+*.log
+*.str

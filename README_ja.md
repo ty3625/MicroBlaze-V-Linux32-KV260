@@ -113,7 +113,7 @@ Vivado の環境を設定して、プロジェクトを生成します。
 ```bash
 source /tools/Xilinx/2025.2/Vivado/settings64.sh
 cd hw
-vivado -mode batch -source build_and_export.tcl
+vivado -mode batch -source microblaze-v-linux32-kv260.tcl
 ```
 
 上記のコマンドを実行すると、プロジェクトのディレクトリ `hw/microblaze-v-linux32-kv260` が生成されます。Vivadoでその中のxprファイルを開きます。プロジェクトが開けたら、Flow navigatorから、[Program and Debug] → Generate Bitstream をクリックし、ビットストリームを生成します。
